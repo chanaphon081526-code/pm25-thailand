@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:58:40+00:00",
+  "generated_at": "2026-12-19T05:10:39+00:00",
   "data_source": "Open-Meteo Air Quality API (CAMS model data)",
   "horizons": [
     3,
@@ -11,39 +11,39 @@
   "provinces": {
     "kanchanaburi": {
       "name": "กาญจนบุรี",
-      "origin_time": "2026-12-19T05:00",
-      "current_pm25": 14.8,
+      "origin_time": "2026-12-19T12:00",
+      "current_pm25": 14.0,
       "forecasts": [
         {
           "horizon_h": 3,
-          "target_time": "2026-12-19T08:00",
-          "pm25": 13.3,
-          "low": 9.3,
-          "high": 19.2,
+          "target_time": "2026-12-19T15:00",
+          "pm25": 14.7,
+          "low": 11.8,
+          "high": 19.0,
           "level": "ดีมาก"
         },
         {
           "horizon_h": 6,
-          "target_time": "2026-12-19T11:00",
-          "pm25": 12.8,
-          "low": 8.1,
-          "high": 20.8,
-          "level": "ดีมาก"
+          "target_time": "2026-12-19T18:00",
+          "pm25": 17.7,
+          "low": 10.8,
+          "high": 25.8,
+          "level": "ดี"
         },
         {
           "horizon_h": 12,
-          "target_time": "2026-12-19T17:00",
-          "pm25": 15.1,
-          "low": 7.3,
-          "high": 22.2,
+          "target_time": "2026-12-20T00:00",
+          "pm25": 23.4,
+          "low": 11.2,
+          "high": 23.6,
           "level": "ดี"
         },
         {
           "horizon_h": 24,
-          "target_time": "2026-12-20T05:00",
-          "pm25": 18.8,
-          "low": 6.7,
-          "high": 28.8,
+          "target_time": "2026-12-20T12:00",
+          "pm25": 15.2,
+          "low": 5.9,
+          "high": 18.0,
           "level": "ดี"
         }
       ],
@@ -194,40 +194,40 @@
     },
     "chiangmai": {
       "name": "เชียงใหม่",
-      "origin_time": "2026-12-19T05:00",
-      "current_pm25": 24.4,
+      "origin_time": "2026-12-19T12:00",
+      "current_pm25": 9.7,
       "forecasts": [
         {
           "horizon_h": 3,
-          "target_time": "2026-12-19T08:00",
-          "pm25": 23.6,
-          "low": 13.9,
-          "high": 25.6,
-          "level": "ดี"
+          "target_time": "2026-12-19T15:00",
+          "pm25": 10.1,
+          "low": 7.6,
+          "high": 11.4,
+          "level": "ดีมาก"
         },
         {
           "horizon_h": 6,
-          "target_time": "2026-12-19T11:00",
-          "pm25": 15.9,
-          "low": 9.0,
-          "high": 20.3,
+          "target_time": "2026-12-19T18:00",
+          "pm25": 16.3,
+          "low": 10.8,
+          "high": 19.0,
           "level": "ดี"
         },
         {
           "horizon_h": 12,
-          "target_time": "2026-12-19T17:00",
-          "pm25": 12.3,
-          "low": 7.4,
-          "high": 18.1,
-          "level": "ดีมาก"
+          "target_time": "2026-12-20T00:00",
+          "pm25": 23.2,
+          "low": 19.0,
+          "high": 32.8,
+          "level": "ดี"
         },
         {
           "horizon_h": 24,
-          "target_time": "2026-12-20T05:00",
-          "pm25": 22.4,
-          "low": 14.8,
-          "high": 30.2,
-          "level": "ดี"
+          "target_time": "2026-12-20T12:00",
+          "pm25": 12.2,
+          "low": 7.8,
+          "high": 16.9,
+          "level": "ดีมาก"
         }
       ],
       "metrics": {
@@ -377,39 +377,39 @@
     },
     "bangkok": {
       "name": "กรุงเทพฯ",
-      "origin_time": "2026-12-19T05:00",
-      "current_pm25": 19.2,
+      "origin_time": "2026-12-19T12:00",
+      "current_pm25": 27.9,
       "forecasts": [
         {
           "horizon_h": 3,
-          "target_time": "2026-12-19T08:00",
-          "pm25": 26.1,
-          "low": 16.3,
-          "high": 33.0,
+          "target_time": "2026-12-19T15:00",
+          "pm25": 31.5,
+          "low": 24.1,
+          "high": 37.4,
           "level": "ปานกลาง"
         },
         {
           "horizon_h": 6,
-          "target_time": "2026-12-19T11:00",
-          "pm25": 21.5,
-          "low": 16.9,
-          "high": 29.9,
-          "level": "ดี"
+          "target_time": "2026-12-19T18:00",
+          "pm25": 32.8,
+          "low": 19.6,
+          "high": 42.3,
+          "level": "ปานกลาง"
         },
         {
           "horizon_h": 12,
-          "target_time": "2026-12-19T17:00",
-          "pm25": 34.6,
-          "low": 16.7,
-          "high": 41.0,
+          "target_time": "2026-12-20T00:00",
+          "pm25": 26.6,
+          "low": 14.1,
+          "high": 40.3,
           "level": "ปานกลาง"
         },
         {
           "horizon_h": 24,
-          "target_time": "2026-12-20T05:00",
-          "pm25": 26.0,
-          "low": 11.3,
-          "high": 33.3,
+          "target_time": "2026-12-20T12:00",
+          "pm25": 26.6,
+          "low": 17.6,
+          "high": 39.6,
           "level": "ปานกลาง"
         }
       ],
